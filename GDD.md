@@ -12,4 +12,3 @@
 * Arte.
 * Música.
 
-[GDD Inicial.pdf](https://github.com/user-attachments/files/18414901/GDD.Inicial.pdf)
