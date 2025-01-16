@@ -1,0 +1,1 @@
+El juego tendrá el mismo título que el videojuego original: “Bomberman ‘93”.
