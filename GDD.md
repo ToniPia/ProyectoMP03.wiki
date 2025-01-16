@@ -3,6 +3,12 @@
 -Documento de diseño del videojuego a desarrollar en C++ con Visual Studio, más SDL.
 
 * Nombre del juego:
-
-El juego tendrá el mismo título que el videojuego original: “Bomberman ‘93”.
+* Resumen del juego:
+* Juego y mecánicas:
+* Historia, escenario y personajes:
+* Niveles:
+* Interfaces:
+* Inteligencia Artificial:
+* Arte:
+* Música:
 
